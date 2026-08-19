@@ -1,0 +1,6 @@
+{
+  "name": "Nikah Yuk",
+  "description": "Production-ready SaaS for creating dream wedding invitations and managing wedding planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
