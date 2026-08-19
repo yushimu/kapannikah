@@ -29,7 +29,7 @@ export default function Login() {
         created_at: new Date().toISOString()
       };
       localStorage.setItem('mock_admin_login', JSON.stringify(adminUser));
-      window.location.href = location.state?.from?.pathname || '/admin';
+      navigate(location.state?.from?.pathname || '/admin', { replace: true });
       return;
     }
 
